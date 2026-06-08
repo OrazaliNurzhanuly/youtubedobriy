@@ -1,0 +1,56 @@
+.preview {
+  background: var(--surface); border-radius: var(--r); border: 1px solid var(--border); overflow: hidden;
+}
+.previewHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 8px 12px; background: var(--surface2); border-bottom: 1px solid var(--border);
+}
+.previewTitle {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--text3); font-family: var(--font-mono);
+}
+.segCount { font-size: 11px; color: var(--gold); font-family: var(--font-mono); }
+
+.previewBody { display: flex; gap: 12px; padding: 12px; align-items: flex-start; }
+
+.videoWrap {
+  flex: 1; background: #000; border-radius: var(--r); overflow: hidden;
+  border: 1px solid var(--border2); aspect-ratio: 16/9;
+  display: flex; align-items: center; justify-content: center;
+}
+.video { width: 100%; height: 100%; display: block; object-fit: contain; }
+
+.noSegs {
+  color: var(--text3); font-size: 12px; text-align: center;
+  padding: 20px; font-family: var(--font-mono); line-height: 1.9;
+}
+.key {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 16px; height: 16px; background: var(--active); border: 1px solid var(--border2);
+  border-radius: 3px; font-size: 10px; color: var(--gold); font-weight: 700; vertical-align: middle;
+}
+
+.controls { display: flex; flex-direction: column; gap: 7px; width: 230px; }
+.playBtn {
+  width: 100%; padding: 8px; background: var(--red); color: #fff;
+  border-radius: var(--r); font-size: 17px; font-weight: 700;
+}
+.playBtn:hover:not(:disabled) { background: #cc0000; }
+
+.segList { display: flex; flex-direction: column; gap: 3px; max-height: 220px; overflow-y: auto; }
+.segItem {
+  display: flex; align-items: center; gap: 7px; padding: 5px 7px;
+  background: var(--surface2); border-radius: 4px; cursor: pointer;
+  border: 1px solid transparent; transition: border-color 0.1s, background 0.1s;
+}
+.segItem:hover { background: var(--hover); border-color: var(--border2); }
+.segActive { border-color: var(--red) !important; background: var(--red-dim) !important; }
+
+.segNum { font-family: var(--font-mono); font-size: 10px; color: var(--text3); min-width: 12px; text-align: center; }
+.segThumb { width: 46px; height: 26px; object-fit: cover; border-radius: 2px; }
+.segInfo { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.segName {
+  font-size: 11px; color: var(--text); white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis; font-family: var(--font-mono);
+}
+.segRange { font-size: 10px; color: var(--gold); font-family: var(--font-mono); }
